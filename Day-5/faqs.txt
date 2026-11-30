@@ -1,0 +1,43 @@
+# Sweet Crumbs Home Bakery - FAQs
+# Training knowledge base for the Day 5 RAG exercise.
+# These are fictional sample policies. Replace them with the bakery's real policies
+# before using this assistant with actual customers.
+
+Q: What products are available and what are their prices?
+A: Plum cake costs Rs 500, chocolate cake costs Rs 650, and cupcakes cost Rs 80 each.
+
+Q: Do you deliver?
+A: We deliver within 5 km of the bakery. Delivery costs Rs 50 and is free for orders above Rs 1,000.
+
+Q: What payment methods do you accept?
+A: We accept UPI and cash. Orders above Rs 1,000 require a 50% advance payment by UPI.
+
+Q: What is your cancellation policy?
+A: Cancellation is free up to 12 hours before pickup. After that, the advance payment is not refunded.
+
+Q: Can I order a photo cake or a custom-designed cake?
+A: Photo cakes and custom designs require 48 hours' notice.
+
+Q: How early should I place a regular order?
+A: Regular orders require at least 24 hours' notice.
+
+Q: Are eggless cakes available?
+A: All our cakes have eggless versions at the same price.
+
+Q: Do your products contain nuts?
+A: Plum cake contains nuts and dried fruit. Cupcakes and chocolate cake are nut-free.
+
+Q: How should I store the cake?
+A: Keep cakes in the refrigerator and eat them within 3 days.
+
+Q: Can you write a message on the cake?
+A: A message on the cake is free, up to 20 letters.
+
+Q: Do you provide candles?
+A: Candles are free with every cake.
+
+Q: Do you offer discounts for bulk orders?
+A: Bulk-order discounts require the owner's approval.
+
+Q: What are your opening and pickup hours?
+A: Monday to Saturday, 9 AM to 8 PM. Sunday, 10 AM to 6 PM.
